@@ -7,6 +7,6 @@ function generateWords() {
         return;
     }
     for (let i = 1; i <= 700; i++) {
-        show.innerHTML += `<p class="word">${word}</p>`;
+        show.innerHTML += `<p c/lass="word">${word}</p>`;
     }
 }
